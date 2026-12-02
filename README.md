@@ -1,5 +1,15 @@
 # auto-version-hook
 
+> ## ⚠️ This project has moved to [voohook](https://github.com/AndrewZakh/voohook)
+>
+> auto-version-hook lives on as voohook's **version** domain, merged with
+> auto-submodule into one tool: `pip install voohook` — same config, same
+> semantics, one owl. This repository is frozen at
+> [v1.7.0](https://github.com/AndrewZakh/auto-version-hook/releases/tag/v1.7.0)
+> and stays clonable: existing `rev:` pins and
+> `pip install git+https://github.com/AndrewZakh/auto-version-hook.git`
+> keep working.
+
 ![OWL-THAT-WATCHES](./assets/logo-dark.svg)
 
 [![release](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAndrewZakh%2Fauto-version-hook%2Fmain%2Fenv.yml&query=%24.version&label=release&color=fca311)](https://github.com/AndrewZakh/auto-version-hook/tags)
